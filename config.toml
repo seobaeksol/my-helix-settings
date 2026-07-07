@@ -1,0 +1,27 @@
+theme = "no-bg-onedark"
+
+[editor]
+mouse = false
+line-number = "relative"
+completion-timeout = 50
+bufferline = "always"
+true-color = true
+cursorline = true
+
+[editor.file-picker]
+hidden = false
+
+[editor.soft-wrap]
+enable = true
+
+[editor.cursor-shape]
+normal = "block"
+insert = "bar"
+select = "underline"
+
+[editor.indent-guides]
+render = true
+
+[keys.normal]
+C-j = ["extend_to_line_bounds", "delete_selection", "paste_after"]
+C-k = ["extend_to_line_bounds", "delete_selection", "move_visual_line_up", "paste_before"]

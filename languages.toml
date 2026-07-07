@@ -1,0 +1,22 @@
+[[language]]
+name = "rust"
+auto-format = true
+language-servers = ["rust-analyzer"]
+formatter = { command = "rustfmt"}
+
+[language-server.rust-analyzer]
+config = { procmacro = { ignored = { leptos_macro = [
+  "server"
+]}}}
+
+[language-server.csharp]
+command = "roslyn-language-server"
+args = ["--stdio", "--autoLoadProjects"]
+
+[[language]]
+name = "c-sharp"
+language-servers = ["csharp"]
+
+[[language]]
+name = "markdown"
+formatter = { command = "dprint", args = ["fmt", "--stdin", "md"]}
